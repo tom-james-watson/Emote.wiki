@@ -1,6 +1,6 @@
 Fedora and Ubuntu (since 21.04) use the [Wayland](https://wayland.freedesktop.org/) session by default.
 
-By design, Wayland prevents apps from registering global hotkeys. Until something is implemented to allow us to do that, you must manually add a shortcut. In Gnome, you can add a global keyboard shortcut with the following steps:
+By design, Wayland prevents apps from registering global hotkeys. Until something is implemented to allow us to do that, you must manually add a shortcut that executes `emote`. In Gnome, you can add a global keyboard shortcut with the following steps:
 
 * Open "Settings"
 * Navigate to the "Keyboard" settings in the sidebar

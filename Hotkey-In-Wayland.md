@@ -10,7 +10,7 @@ By design, Wayland prevents apps from registering global hotkeys. Until somethin
 
 <img width="400" src="https://i.imgur.com/wGw5Q01.png">
 
-For now, Emote works better under X11 - you can configure the global keyboard shortcut in the app itself and the app generally will respond to the shortcut more quickly. If desired, you can switch back to an X11 session like so:
+For now, Emote works better under X11 - you can configure the global keyboard shortcut in the app itself and the app generally will respond to the shortcut more quickly. Emojis are also auto-inserted into the focussed app under X11. If desired, you can switch back to an X11 session like so:
 
 * Log out
 * Click name

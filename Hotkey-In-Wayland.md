@@ -6,7 +6,9 @@ By design, Wayland prevents apps from registering global hotkeys. Until somethin
 * Navigate to the "Keyboard" settings in the sidebar
 * Scroll down to "Keyboard Shortcuts" and press "Customize Shortcuts"
 * Select "Custom Shortcuts" and then "Add Shortcut"
-* Set a name, set "Command" to `emote` and choose your desired shortcut
+* Set a name, choose your desired shortcut and then set "Command" to
+    * If you have installed via snap: `emote`
+    * If you have installed via flaptak: `flatpak run com.tomjwatson.Emote`
 
 <img width="400" src="https://i.imgur.com/wGw5Q01.png">
 
